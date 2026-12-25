@@ -821,8 +821,8 @@ jobs:
         with:
           name: SiwananSupportClient-Files
           path: |
-            ./sigoutput/*.exe
-            ./sigoutput/*.msi
+            ./SignOutput/*.exe
+            ./SignOutput/*.msi
                 
       - name: send file to api server
         if: ${{ env.rdgen == 'false' }}
